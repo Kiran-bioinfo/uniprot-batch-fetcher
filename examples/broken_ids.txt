@@ -1,0 +1,7 @@
+# Deliberately broken list: demonstrates how failures are reported
+# without ever crashing the run. Try it:
+#   python fetch_uniprot.py --input examples/broken_ids.txt --out demo_errors/
+P04637   # good entry (TP53)
+O00000   # well-formed but nonexistent -> reason code: not_found
+P0463X   # typo / malformed accession -> ignored before any request is made
+Q15086   # secondary (merged) accession -> auto-resolves to primary P04637

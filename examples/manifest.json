@@ -1,0 +1,35 @@
+{
+  "tool": "uniprot-batch-fetcher",
+  "version": "1.0.0",
+  "command": "python fetch_uniprot.py --input examples/sample_ids.txt --out examples --delay 0.3",
+  "input_file": "examples/sample_ids.txt",
+  "started_at": "2026-12-07T13:49:36+00:00",
+  "finished_at": "2026-12-07T13:52:38+00:00",
+  "duration_seconds": 181.59,
+  "uniprot_release": "2026_04",
+  "uniprot_release_date": "04-November-2026",
+  "base_url": "https://rest.uniprot.org/uniprotkb/",
+  "parameters": {
+    "delay_seconds": 0.3,
+    "retries": 3,
+    "timeout_seconds": 30
+  },
+  "counts": {
+    "ids_in_input": 10,
+    "non_accession_tokens_ignored": 0,
+    "unique_ids": 10,
+    "fetched": 10,
+    "failed": 0
+  },
+  "failed_summary": {},
+  "environment": {
+    "python": "3.12.16",
+    "requests": "2.32.5",
+    "pandas": "2.2.3"
+  },
+  "output_sha256": {
+    "proteins.fasta": "9c975c63f872ddea5ebb5cad6b0b2135ff121c35628f955af20c9be744e6737e",
+    "metadata.csv": "552d1032f6177b16f80ed678a38869e83755e138eeb016c743854ab0f2873641",
+    "failed_ids.log": null
+  }
+}

@@ -1,0 +1,12 @@
+# 10 well-known human proteins, one UniProt accession per line.
+# Drug-discovery / cancer-biology relevant targets.
+P04637   # TP53  - tumor suppressor p53
+P00533   # EGFR  - epidermal growth factor receptor
+P38398   # BRCA1 - breast cancer type 1 susceptibility protein
+P31749   # AKT1  - AKT serine/threonine kinase 1
+P24941   # CDK2  - cyclin-dependent kinase 2
+P03372   # ESR1  - estrogen receptor
+P37231   # PPARG - peroxisome proliferator-activated receptor gamma
+Q12809   # KCNH2 - hERG channel (cardiotoxicity screening)
+P10636   # MAPT  - microtubule-associated protein tau
+P05067   # APP   - amyloid-beta precursor protein
