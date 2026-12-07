@@ -1,6 +1,9 @@
 # Generated output directory
 results/
 
+# Docs
+docs/
+
 # Python
 __pycache__/
 *.py[cod]
