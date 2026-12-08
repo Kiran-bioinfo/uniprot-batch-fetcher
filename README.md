@@ -12,6 +12,10 @@
   Turn a list of UniProtKB accession IDs into analysis-ready <code>proteins.fasta</code>, <code>metadata.csv</code>, and a reproducible <code>manifest.json</code>—via CLI or web UI.
 </p>
 
+<p align="center">
+  <strong>Live Web App:</strong> <a href="https://uniprot-batch-fetcher.streamlit.app/">https://uniprot-batch-fetcher.streamlit.app/</a>
+</p>
+
 ---
 
 ## Features
