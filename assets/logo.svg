@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- Left ribbon: crisp slate -->
+  <path
+    d="M32 22V68C32 85.6731 46.3269 100 64 100C70.2 100 76 98.2 80.9 95.1"
+    stroke="#1E293B"
+    stroke-width="20"
+    stroke-linecap="round"
+  />
+  <!-- Right interlocking ribbon: UniProt blue -->
+  <path
+    d="M96 22V68C96 85.6731 81.6731 100 64 100"
+    stroke="#0066CC"
+    stroke-width="20"
+    stroke-linecap="round"
+  />
+</svg>
