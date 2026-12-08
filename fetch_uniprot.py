@@ -96,7 +96,12 @@ def read_ids(path: Path) -> tuple[list[str], int, int]:
                 line = line.split("#", 1)[0]  # drop trailing comments
                 raw.extend(line.split())
 
-    cleaned = [t.upper() for t in (token.strip() for token in raw) if t.strip()]
+    return parse_tokens(raw)
+
+
+def parse_tokens(raw_tokens: list[str]) -> tuple[list[str], int, int]:
+    """Validate, uppercase, and deduplicate raw tokens using ACCESSION_RE."""
+    cleaned = [t.upper() for t in (token.strip() for token in raw_tokens) if t.strip()]
     seen, ids, ignored = set(), [], 0
     for token in cleaned:
         if not ACCESSION_RE.match(token):      # headers, gene symbols, numbers...

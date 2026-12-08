@@ -181,3 +181,10 @@ def test_fetch_entry_retries_on_network_error(monkeypatch):
     status, payload, _ = fu.fetch_entry(session, "P04637", retries=3, timeout=5)
     assert status == "ok" and payload == ENTRY
     assert session.calls == 3                        # two failures, one success
+
+
+def test_parse_tokens_shared():
+    ids, total, ignored = fu.parse_tokens(["p04637", "TP53", "P04637", " ", "P38398"])
+    assert ids == ["P04637", "P38398"]
+    assert total == 4
+    assert ignored == 1

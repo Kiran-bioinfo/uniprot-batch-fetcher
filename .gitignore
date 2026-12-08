@@ -1,6 +1,18 @@
 # Generated output directory
 results/
 
+# Secrets & credentials — never commit
+.env
+.env.*
+*.env
+secrets.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+.streamlit/secrets.toml
+
 # Docs
 docs/
 
