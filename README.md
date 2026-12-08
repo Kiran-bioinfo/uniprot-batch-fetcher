@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/logo.svg" alt="uniprot-batch-fetcher logo" width="84" />
+  <img src="assets/banner.jpg" alt="uniprot-batch-fetcher banner" width="100%" />
+</p>
+
+<p align="center">
+  <img src="assets/logo.png" alt="uniprot-batch-fetcher logo" width="84" />
 </p>
 
 <h1 align="center">uniprot-batch-fetcher</h1>

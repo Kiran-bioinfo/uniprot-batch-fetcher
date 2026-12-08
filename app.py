@@ -23,7 +23,16 @@ from fetch_uniprot import (
     parse_tokens,
 )
 
-st.set_page_config(page_title="UniProt Batch Fetcher", page_icon="🧬", layout="wide")
+from pathlib import Path
+
+_ASSETS_DIR = Path(__file__).resolve().parent / "assets"
+_LOGO_PATH = _ASSETS_DIR / "logo.png"
+
+st.set_page_config(
+    page_title="UniProt Batch Fetcher",
+    page_icon=str(_LOGO_PATH) if _LOGO_PATH.exists() else "🧬",
+    layout="wide",
+)
 
 st.markdown(
     """
